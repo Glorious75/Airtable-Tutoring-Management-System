@@ -1,4 +1,4 @@
-# 📚 Airtable Tutoring Management System
+# Airtable Tutoring Management System
 ### Built with Airtable · Interface Designer · Airtable Automations · Slack · Gmail
 
 ![Status](https://img.shields.io/badge/Status-Live%20%E2%9C%85-brightgreen?style=for-the-badge)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 A fully centralised **Tutoring Management System** built in **Airtable** for a fast-growing tutoring company with **100+ students** and **20+ tutors**. The system replaces scattered Google Workspace processes with a single, structured hub — giving admins full visibility and tutors filtered access to only their assigned students.
 
@@ -26,13 +26,13 @@ The system includes:
 
 ---
 
-## 🎬 Loom Walkthrough
+##  Loom Walkthrough
 
 [![▶ Watch Full System Walkthrough](https://img.shields.io/badge/▶%20Watch-Full%20System%20Walkthrough-18BFFF?style=for-the-badge)](https://drive.google.com/file/d/1y0AOMZ6oNDG5f49CqG86LZxtbYGB3Oeh/view?usp=sharing)
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 The five tables are interconnected through Airtable's linked record and lookup field system:
 
@@ -53,9 +53,9 @@ STUDENTS (Master Table)
 
 ---
 
-## 🗄️ Five Core Tables
+##  Five Core Tables
 
-### 1. 👨‍🎓 Students (Master Table)
+### 1.  Students (Master Table)
 The central hub — all student and parent information lives here.
 
 | Field | Type | Purpose |
@@ -70,7 +70,7 @@ The central hub — all student and parent information lives here.
 
 ---
 
-### 2. 👩‍🏫 Tutors Table
+### 2.  Tutors Table
 Stores all tutor records. The `Assigned Students` field is auto-populated via reverse link from the Students table.
 
 | Field | Type | Purpose |
@@ -84,7 +84,7 @@ Stores all tutor records. The `Assigned Students` field is auto-populated via re
 
 ---
 
-### 3. 📋 Session Tracking (Homework & Attendance)
+### 3.  Session Tracking (Homework & Attendance)
 Tracks individual tutoring sessions — attendance, homework and test dates.
 
 | Field | Type | Purpose |
@@ -100,7 +100,7 @@ Tracks individual tutoring sessions — attendance, homework and test dates.
 
 ---
 
-### 4. 🗓️ Classes/Sessions Table
+### 4.  Classes/Sessions Table
 Group class schedules and information, linked to enrolled students and assigned tutors.
 
 ---
@@ -110,7 +110,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-## 🔐 Roles & Permissions
+##  Roles & Permissions
 
 | Role | Access Level | Permissions |
 |---|---|---|
@@ -129,7 +129,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-## ⚡ 4 Automated Workflows
+##  4 Automated Workflows
 
 ### Automation 1 — 🎓 New Student Onboarding
 **Trigger:** Record created in Students (Master Table)
@@ -156,7 +156,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-### Automation 3 — 🚨 Absence Alert
+### Automation 3 —  Absence Alert
 **Trigger:** Attendance Status = `Absent` in Session Tracking
 
 **Actions:**
@@ -167,7 +167,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-### Automation 4 — 📅 Test Reminder
+### Automation 4 —  Test Reminder
 **Trigger:** Test Date field is within X days of today
 
 **Actions:**
@@ -178,7 +178,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-## 📈 Business Impact
+##  Business Impact
 
 | Area | Before | After |
 |---|---|---|
@@ -192,7 +192,7 @@ Complete audit trail of every automated notification sent — trigger type, reci
 
 ---
 
-## 📁 Repository Contents
+##  Repository Contents
 
 ```
 airtable-tutoring-management-system/
@@ -235,7 +235,7 @@ airtable-tutoring-management-system/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 | Feature | Description |
 |---|---|
@@ -248,7 +248,7 @@ airtable-tutoring-management-system/
 
 ---
 
-## 📄 Documentation
+##  Documentation
 
 This project is fully documented with a **13-page Standard Operating Procedure (SOP)** covering:
 - System architecture and table relationships
@@ -263,7 +263,7 @@ The SOP is included in the `/docs` folder of this repository.
 
 ---
 
-## 👩🏾‍💻 About the Builder
+##  About the Builder
 
 **Gloria Njorteah** — Strategic Business Analyst & AI Automation Specialist
 
