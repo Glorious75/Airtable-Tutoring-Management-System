@@ -12,7 +12,7 @@
 
 ## Project Overview
 
-A fully centralised **Tutoring Management System** built in **Airtable** for a fast-growing tutoring company with **100+ students** and **20+ tutors**. The system replaces scattered Google Workspace processes with a single, structured hub — giving admins full visibility and tutors filtered access to only their assigned students.
+A fully centralised **Tutoring Management System** built in **Airtable** for a fast-growing tutoring company with **100+ students** and **20+ tutors**. The system replaces scattered Google Workspace processes with a single, structured hub giving admins full visibility and tutors filtered access to only their assigned students.
 
 The system includes:
 - ✅ **5 interconnected tables** covering students, tutors, sessions, classes and notifications
@@ -215,7 +215,7 @@ airtable-tutoring-management-system/
 
 ---
 
-## 🚀 How to Replicate This System
+##  How to Replicate This System
 
 ### Prerequisites
 - Airtable account (Free or Pro — Pro required for automations)
